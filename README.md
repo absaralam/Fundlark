@@ -1,3 +1,22 @@
+# Fundlark
+
+Find research funding, check official calls with your own AI assistant, and track applications in your browser
+
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-black" alt="MIT license"></a> <a href="https://github.com/dryang21/Fundlark/actions/workflows/tests.yml"><img src="https://github.com/dryang21/Fundlark/actions/workflows/tests.yml/badge.svg" alt="Tests"></a> <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex%20%7C%20Cursor-black" alt="Works with Claude Code, Codex and Cursor">
+
+## Table of contents
+
+- [What you get](#what-you-get)
+- [Three ways to use it](#three-ways-to-use-it)
+- [Use it with your AI assistant](#use-it-with-your-ai-assistant)
+- [For you](#for-you)
+- [For AI agents](#for-ai-agents)
+- [What's in the catalog](#whats-in-the-catalog)
+- [Privacy](#privacy)
+- [FAQ](#faq)
+
+---
+
 <p align="center">
   <img src="docs/demo/lark.svg" alt="" width="64" height="64">
 </p>
@@ -14,9 +33,6 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-black" alt="MIT license"></a>
-  <a href="https://github.com/dryang21/Fundlark/actions/workflows/tests.yml"><img src="https://github.com/dryang21/Fundlark/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
-  <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex%20%7C%20Cursor-black" alt="Works with Claude Code, Codex and Cursor">
 </p>
 
 <p align="center">
@@ -166,3 +182,7 @@ Open [localhost:8059](http://127.0.0.1:8059/). No database, login or paid API ne
 ---
 
 <p align="center"><em>Built for researchers, because finding funding is already enough work.</em><br>MIT licensed · <a href="CHANGELOG.md">Changelog</a></p>
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.

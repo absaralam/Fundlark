@@ -28,3 +28,7 @@ For monitored sources, use **Review changes** to compare retained page snapshots
 ## Security issues
 
 For production deployments, add authentication and rate limits to write/sync endpoints, use sandboxed parsers for uploaded PDFs/DOCX, and implement a security disclosure process. The prototype is currently designed for local development, not unattended public administration.
+
+## Maintainer
+
+This repository is maintained by [@absaralam](https://github.com/absaralam).
